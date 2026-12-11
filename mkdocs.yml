@@ -1,0 +1,24 @@
+site_name: Elites Grid Resources
+site_url: https://edtechailearning.github.io/elitesgrid-resources/
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+    - scheme: slate
+      primary: indigo
+      accent: amber
+  features:
+    - navigation.instant
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Quantitative Ability: quant.md
+  - DILR: dilr.md
+  - VARC: varc.md
+  - Previous Year Papers: pyqs.md
+  - Free Mock Tests: mocks.md
